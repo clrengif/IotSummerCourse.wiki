@@ -5,7 +5,7 @@
 
 ## Instalar las librerías de Proteus
 
-Bajar los archivos ubicados en [Librerias](https://github.com/clrengif/IotSummerCourse/commit/93c4c117490439f3252f6f0cc95ded5ab0a4d3f8)
+Bajar los archivos ubicados en [Librerias](https://github.com/clrengif/IotSummerCourse/tree/master/Arduino/Librerias%20de%20Proteus)
 
 Instalarlas en la carpeta **LIBRARY**
 Normalmente ubicado en
